@@ -1,3 +1,7 @@
+/*
+  Lumen Eighty Template
+  https://templatemo.com/tm-628-lumen-eighty
+*/
 
 /* ============ TOKENS ============ */
 :root {
@@ -478,12 +482,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 
 /* dark overlay 15 % */
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.15);
-}
+
 
 /* obsah musí byť nad overlayom */
 .hero {
