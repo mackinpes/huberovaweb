@@ -1,7 +1,3 @@
-/*
-  Lumen Eighty Template
-  https://templatemo.com/tm-628-lumen-eighty
-*/
 
 (function () {
   'use strict';
